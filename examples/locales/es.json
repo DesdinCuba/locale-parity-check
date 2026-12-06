@@ -1,0 +1,4 @@
+{
+  "title": "Bienvenido",
+  "cart": { "count": "Tiene {count} artículos", "empty": "Su carrito está vacío" }
+}

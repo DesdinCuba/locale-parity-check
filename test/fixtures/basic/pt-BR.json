@@ -1,0 +1,7 @@
+{
+  "menu": { "open": "Abrir" },
+  "greeting": "Olá, {name}!",
+  "items": "Você tem %d itens",
+  "brand": "Acme Cloud",
+  "empty_ok": "Nada aqui"
+}

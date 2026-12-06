@@ -1,0 +1,13 @@
+{
+  "name": "locale-parity-check",
+  "version": "0.1.0",
+  "description": "Fail the build when a translation is missing, empty, untranslated or has different placeholders in another language. Zero dependencies.",
+  "keywords": ["i18n", "l10n", "translations", "locales", "json", "ci", "lint", "spanish", "placeholders"],
+  "license": "MIT",
+  "author": "D&C Capital Holdings 1M LLC",
+  "bin": { "locale-parity-check": "bin/locale-parity-check.js" },
+  "main": "src/index.js",
+  "files": ["bin", "src", "LICENSE", "README.md"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}

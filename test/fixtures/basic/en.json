@@ -1,0 +1,7 @@
+{
+  "menu": { "open": "Open", "save": "Save file" },
+  "greeting": "Hello, {name}!",
+  "items": "You have %d items",
+  "brand": "Acme Cloud",
+  "empty_ok": "Nothing here"
+}

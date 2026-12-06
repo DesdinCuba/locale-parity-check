@@ -1,0 +1,8 @@
+{
+  "menu": { "open": "Abrir", "save": "Guardar archivo" },
+  "greeting": "¡Hola, {nombre}!",
+  "items": "Tiene %d artículos",
+  "brand": "Acme Cloud",
+  "empty_ok": "  ",
+  "old_key": "Viejo"
+}
